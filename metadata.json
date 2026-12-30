@@ -1,0 +1,6 @@
+{
+  "name": "Sol Couvoirs",
+  "description": "منصة ذكية متكاملة لمراقبة وإدارة آلات تفقيس البيض بمعمارية الأمان المزدوج XM-18 و ESP32",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

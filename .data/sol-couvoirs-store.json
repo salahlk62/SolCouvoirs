@@ -1,0 +1,4590 @@
+{
+  "couvoirs": {
+    "sol-couvoir-01": {
+      "id": "sol-couvoir-01",
+      "name": "حاضنة النور الرئيسية",
+      "branch": "الفرع الرئيسي — جناح التفقيس أ",
+      "capacity": 1056,
+      "lanIp": "192.168.1.45",
+      "sensorModel": "SHT30",
+      "controllerModel": "XM-18 + ESP32-WROOM",
+      "thresholds": {
+        "tempMin": 37.2,
+        "tempMax": 37.9,
+        "tempTarget": 37.6,
+        "humMin": 50,
+        "humMax": 60,
+        "humTarget": 55,
+        "hatchHumMin": 65,
+        "hatchHumMax": 75
+      },
+      "batch": {
+        "species": "chicken",
+        "batchCode": "SC-2026-014",
+        "eggCount": 980,
+        "startedAt": 1796954190038,
+        "totalDays": 21,
+        "hatchLockdownDay": 18
+      },
+      "live": {
+        "couvoirId": "sol-couvoir-01",
+        "sensorOk": true,
+        "temp": 37.6,
+        "hum": 55,
+        "heaterOn": true,
+        "turnerOn": false,
+        "alarm": false,
+        "uptimeSec": 14845,
+        "updatedAt": 1797904684407
+      },
+      "history": [
+        {
+          "ts": 1797732690038,
+          "temp": 37.48,
+          "hum": 57.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797733590038,
+          "temp": 37.6,
+          "hum": 57.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797734490038,
+          "temp": 37.52,
+          "hum": 59,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797735390038,
+          "temp": 37.68,
+          "hum": 57.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797736290038,
+          "temp": 37.73,
+          "hum": 57.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797737190038,
+          "temp": 37.74,
+          "hum": 57.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797738090038,
+          "temp": 37.76,
+          "hum": 57.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797738990038,
+          "temp": 37.75,
+          "hum": 56.5,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797739890038,
+          "temp": 37.75,
+          "hum": 56.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797740790038,
+          "temp": 37.69,
+          "hum": 57.1,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797741690038,
+          "temp": 37.72,
+          "hum": 56.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797742590038,
+          "temp": 37.69,
+          "hum": 56,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797743490038,
+          "temp": 37.76,
+          "hum": 54.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797744390038,
+          "temp": 37.66,
+          "hum": 55.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797745290038,
+          "temp": 37.59,
+          "hum": 54,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797746190038,
+          "temp": 37.62,
+          "hum": 55,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797747090038,
+          "temp": 37.62,
+          "hum": 53.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797747990038,
+          "temp": 37.56,
+          "hum": 53.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797748890038,
+          "temp": 37.5,
+          "hum": 54.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797749790038,
+          "temp": 37.53,
+          "hum": 53.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797750690038,
+          "temp": 37.45,
+          "hum": 54.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797751590038,
+          "temp": 37.38,
+          "hum": 53.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797752490038,
+          "temp": 37.5,
+          "hum": 55,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797753390038,
+          "temp": 37.47,
+          "hum": 55.1,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797754290038,
+          "temp": 37.49,
+          "hum": 55.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797755190038,
+          "temp": 37.53,
+          "hum": 55.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797756090038,
+          "temp": 37.52,
+          "hum": 55.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797756990038,
+          "temp": 37.64,
+          "hum": 56.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797757890038,
+          "temp": 37.62,
+          "hum": 57.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797758790038,
+          "temp": 37.65,
+          "hum": 57.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797759690038,
+          "temp": 37.72,
+          "hum": 57.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797760590038,
+          "temp": 37.74,
+          "hum": 58.8,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797761490038,
+          "temp": 37.7,
+          "hum": 58.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797762390038,
+          "temp": 37.72,
+          "hum": 57.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797763290038,
+          "temp": 37.69,
+          "hum": 57.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797764190038,
+          "temp": 37.76,
+          "hum": 58.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797765090038,
+          "temp": 37.67,
+          "hum": 57.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797765990038,
+          "temp": 37.78,
+          "hum": 57.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797766890038,
+          "temp": 37.68,
+          "hum": 57.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797767790038,
+          "temp": 37.58,
+          "hum": 58.1,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797768690038,
+          "temp": 37.55,
+          "hum": 55.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797769590038,
+          "temp": 37.52,
+          "hum": 56.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797770490038,
+          "temp": 37.49,
+          "hum": 55.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797771390038,
+          "temp": 37.45,
+          "hum": 55.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797772290038,
+          "temp": 37.44,
+          "hum": 55.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797773190038,
+          "temp": 37.48,
+          "hum": 55.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797774090038,
+          "temp": 37.47,
+          "hum": 53.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797774990038,
+          "temp": 37.41,
+          "hum": 53.2,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797775890038,
+          "temp": 37.46,
+          "hum": 54.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797776790038,
+          "temp": 37.43,
+          "hum": 54.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797777690038,
+          "temp": 37.56,
+          "hum": 53.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797778590038,
+          "temp": 37.53,
+          "hum": 54.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797779490038,
+          "temp": 37.54,
+          "hum": 53.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797780390038,
+          "temp": 37.62,
+          "hum": 54.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797781290038,
+          "temp": 37.6,
+          "hum": 55.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797782190038,
+          "temp": 37.66,
+          "hum": 54.5,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797783090038,
+          "temp": 37.69,
+          "hum": 54.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797783990038,
+          "temp": 37.73,
+          "hum": 55.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797784890038,
+          "temp": 37.81,
+          "hum": 55.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797785790038,
+          "temp": 37.79,
+          "hum": 56,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797786690038,
+          "temp": 37.72,
+          "hum": 57.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797787590038,
+          "temp": 37.78,
+          "hum": 58,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797788490038,
+          "temp": 37.76,
+          "hum": 56.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797789390038,
+          "temp": 37.62,
+          "hum": 57.2,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797790290038,
+          "temp": 37.63,
+          "hum": 58.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797791190038,
+          "temp": 37.66,
+          "hum": 57.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797792090038,
+          "temp": 37.51,
+          "hum": 57.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797792990038,
+          "temp": 37.56,
+          "hum": 58,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797793890038,
+          "temp": 37.47,
+          "hum": 57.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797794790038,
+          "temp": 37.45,
+          "hum": 57.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797795690038,
+          "temp": 37.41,
+          "hum": 58.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797796590038,
+          "temp": 37.45,
+          "hum": 57.2,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797797490038,
+          "temp": 37.38,
+          "hum": 57.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797798390038,
+          "temp": 37.42,
+          "hum": 56.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797799290038,
+          "temp": 37.5,
+          "hum": 54.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797800190038,
+          "temp": 37.54,
+          "hum": 55.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797801090038,
+          "temp": 37.55,
+          "hum": 55.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797801990038,
+          "temp": 37.53,
+          "hum": 55.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797802890038,
+          "temp": 37.62,
+          "hum": 53.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797803790038,
+          "temp": 37.66,
+          "hum": 54.1,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797804690038,
+          "temp": 37.66,
+          "hum": 54.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797805590038,
+          "temp": 37.65,
+          "hum": 54.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797806490038,
+          "temp": 37.72,
+          "hum": 53.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797807390038,
+          "temp": 37.77,
+          "hum": 54.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797808290038,
+          "temp": 37.79,
+          "hum": 54,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797809190038,
+          "temp": 37.82,
+          "hum": 53.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797810090038,
+          "temp": 37.71,
+          "hum": 55.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797810990038,
+          "temp": 37.71,
+          "hum": 55.8,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797811890038,
+          "temp": 37.66,
+          "hum": 55.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797812790038,
+          "temp": 37.65,
+          "hum": 56.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797813690038,
+          "temp": 37.66,
+          "hum": 56,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797814590038,
+          "temp": 37.63,
+          "hum": 56.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797815490038,
+          "temp": 37.6,
+          "hum": 58.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797816390038,
+          "temp": 37.5,
+          "hum": 56.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797817290038,
+          "temp": 37.52,
+          "hum": 58,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797818190038,
+          "temp": 37.39,
+          "hum": 57.8,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797819090038,
+          "temp": 37.43,
+          "hum": 58.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797819990038,
+          "temp": 37.39,
+          "hum": 58.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797820890038,
+          "temp": 37.44,
+          "hum": 58.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797821790038,
+          "temp": 37.53,
+          "hum": 57.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797822690038,
+          "temp": 37.49,
+          "hum": 58.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797823590038,
+          "temp": 37.56,
+          "hum": 56.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797824490038,
+          "temp": 37.61,
+          "hum": 58.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797825390038,
+          "temp": 37.53,
+          "hum": 56.5,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797826290038,
+          "temp": 37.6,
+          "hum": 56.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797827190038,
+          "temp": 37.73,
+          "hum": 55.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797828090038,
+          "temp": 37.77,
+          "hum": 55.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797828990038,
+          "temp": 37.76,
+          "hum": 54.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797829890038,
+          "temp": 37.69,
+          "hum": 53.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797830790038,
+          "temp": 37.7,
+          "hum": 54.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797831690038,
+          "temp": 37.72,
+          "hum": 53.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797832590038,
+          "temp": 37.81,
+          "hum": 54.4,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797833490038,
+          "temp": 37.76,
+          "hum": 53.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797834390038,
+          "temp": 37.71,
+          "hum": 54.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797835290038,
+          "temp": 37.67,
+          "hum": 53.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797836190038,
+          "temp": 37.58,
+          "hum": 54.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797837090038,
+          "temp": 37.6,
+          "hum": 54.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797837990038,
+          "temp": 37.5,
+          "hum": 54.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797838890038,
+          "temp": 37.46,
+          "hum": 55.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797839790038,
+          "temp": 37.46,
+          "hum": 54.8,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797840690038,
+          "temp": 37.51,
+          "hum": 56.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797841590038,
+          "temp": 37.44,
+          "hum": 55.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797842490038,
+          "temp": 37.46,
+          "hum": 56.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797843390038,
+          "temp": 37.46,
+          "hum": 56.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797844290038,
+          "temp": 37.44,
+          "hum": 57.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797845190038,
+          "temp": 37.51,
+          "hum": 58.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797846090038,
+          "temp": 37.56,
+          "hum": 57.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797846990038,
+          "temp": 37.58,
+          "hum": 58.9,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797847890038,
+          "temp": 37.62,
+          "hum": 59.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797848790038,
+          "temp": 37.67,
+          "hum": 59.1,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797849690038,
+          "temp": 37.68,
+          "hum": 57.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797850590038,
+          "temp": 37.66,
+          "hum": 57.1,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797851490038,
+          "temp": 37.7,
+          "hum": 57.1,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797852390038,
+          "temp": 37.72,
+          "hum": 56.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797853290038,
+          "temp": 37.78,
+          "hum": 57.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797854190038,
+          "temp": 37.79,
+          "hum": 56.3,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797855090038,
+          "temp": 37.81,
+          "hum": 55.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797855990038,
+          "temp": 37.75,
+          "hum": 56.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797856890038,
+          "temp": 37.63,
+          "hum": 54.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797857790038,
+          "temp": 37.73,
+          "hum": 54.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797858690038,
+          "temp": 37.6,
+          "hum": 53.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797859590038,
+          "temp": 37.58,
+          "hum": 53.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797860490038,
+          "temp": 37.48,
+          "hum": 54.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797861390038,
+          "temp": 37.46,
+          "hum": 53.3,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797862290038,
+          "temp": 37.5,
+          "hum": 54.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797863190038,
+          "temp": 37.48,
+          "hum": 53.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797864090038,
+          "temp": 37.43,
+          "hum": 53.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797864990038,
+          "temp": 37.42,
+          "hum": 54.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797865890038,
+          "temp": 37.39,
+          "hum": 54.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797866790038,
+          "temp": 37.49,
+          "hum": 54.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797867690038,
+          "temp": 37.42,
+          "hum": 54.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797868590038,
+          "temp": 37.47,
+          "hum": 56.5,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797869490038,
+          "temp": 37.53,
+          "hum": 56.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797870390038,
+          "temp": 37.64,
+          "hum": 56.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797871290038,
+          "temp": 37.68,
+          "hum": 57.1,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797872190038,
+          "temp": 37.71,
+          "hum": 57.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797873090038,
+          "temp": 37.7,
+          "hum": 58.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797873990038,
+          "temp": 37.72,
+          "hum": 57.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797874890038,
+          "temp": 37.71,
+          "hum": 58.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797875790038,
+          "temp": 37.77,
+          "hum": 57.5,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797876690038,
+          "temp": 37.78,
+          "hum": 57.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797877590038,
+          "temp": 37.78,
+          "hum": 58.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797878490038,
+          "temp": 37.76,
+          "hum": 58.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797879390038,
+          "temp": 37.74,
+          "hum": 57.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797880290038,
+          "temp": 37.7,
+          "hum": 58.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797881190038,
+          "temp": 37.59,
+          "hum": 57.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797882090038,
+          "temp": 37.65,
+          "hum": 57.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797882990038,
+          "temp": 37.61,
+          "hum": 55.7,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797883890038,
+          "temp": 37.46,
+          "hum": 54.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797884790038,
+          "temp": 37.49,
+          "hum": 54.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797885690038,
+          "temp": 37.43,
+          "hum": 54.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797886590038,
+          "temp": 37.45,
+          "hum": 53.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797887490038,
+          "temp": 37.49,
+          "hum": 55.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797888390038,
+          "temp": 37.39,
+          "hum": 53.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797889290038,
+          "temp": 37.42,
+          "hum": 53.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797890190038,
+          "temp": 37.45,
+          "hum": 53.7,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797891090038,
+          "temp": 37.45,
+          "hum": 53,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797891990038,
+          "temp": 37.54,
+          "hum": 53.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797892890038,
+          "temp": 37.52,
+          "hum": 53.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797893790038,
+          "temp": 37.56,
+          "hum": 54.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797894690038,
+          "temp": 37.6,
+          "hum": 54.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797895590038,
+          "temp": 37.73,
+          "hum": 56,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797896490038,
+          "temp": 37.71,
+          "hum": 56.1,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797897390038,
+          "temp": 37.81,
+          "hum": 55.6,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797898290038,
+          "temp": 37.77,
+          "hum": 56.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797899190038,
+          "temp": 37.75,
+          "hum": 56.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797900090038,
+          "temp": 37.74,
+          "hum": 57.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797900990038,
+          "temp": 37.71,
+          "hum": 57.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797901890038,
+          "temp": 37.77,
+          "hum": 57.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797902790038,
+          "temp": 37.69,
+          "hum": 57.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797903690038,
+          "temp": 37.61,
+          "hum": 58.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797904590038,
+          "temp": 37.55,
+          "hum": 57.6,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797904620113,
+          "temp": 38.8,
+          "hum": 55,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": true
+        },
+        {
+          "ts": 1797904622360,
+          "temp": 37.6,
+          "hum": 55,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797904683327,
+          "temp": 38.8,
+          "hum": 55,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": true
+        },
+        {
+          "ts": 1797904684407,
+          "temp": 37.6,
+          "hum": 55,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        }
+      ]
+    },
+    "sol-couvoir-02": {
+      "id": "sol-couvoir-02",
+      "name": "حاضنة الواحة للبط",
+      "branch": "الفرع الرئيسي — جناح التفقيس ب",
+      "capacity": 528,
+      "lanIp": "192.168.1.46",
+      "sensorModel": "SHT30",
+      "controllerModel": "XM-18 + ESP32-WROOM",
+      "thresholds": {
+        "tempMin": 37.1,
+        "tempMax": 37.8,
+        "tempTarget": 37.5,
+        "humMin": 55,
+        "humMax": 65,
+        "humTarget": 60,
+        "hatchHumMin": 70,
+        "hatchHumMax": 80
+      },
+      "batch": {
+        "species": "duck",
+        "batchCode": "SC-2026-019",
+        "eggCount": 460,
+        "startedAt": 1795744590038,
+        "totalDays": 28,
+        "hatchLockdownDay": 25
+      },
+      "live": {
+        "couvoirId": "sol-couvoir-02",
+        "sensorOk": true,
+        "temp": 37.5,
+        "hum": 73.2,
+        "heaterOn": false,
+        "turnerOn": false,
+        "alarm": false,
+        "uptimeSec": 42150,
+        "updatedAt": 1797904587038
+      },
+      "history": [
+        {
+          "ts": 1797774990038,
+          "temp": 37.27,
+          "hum": 70.7,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797775890038,
+          "temp": 37.37,
+          "hum": 70.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797776790038,
+          "temp": 37.39,
+          "hum": 69.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797777690038,
+          "temp": 37.4,
+          "hum": 69.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797778590038,
+          "temp": 37.39,
+          "hum": 71,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797779490038,
+          "temp": 37.46,
+          "hum": 71.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797780390038,
+          "temp": 37.56,
+          "hum": 71.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797781290038,
+          "temp": 37.59,
+          "hum": 72.1,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797782190038,
+          "temp": 37.59,
+          "hum": 71.6,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797783090038,
+          "temp": 37.61,
+          "hum": 71.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797783990038,
+          "temp": 37.62,
+          "hum": 72.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797784890038,
+          "temp": 37.72,
+          "hum": 73.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797785790038,
+          "temp": 37.72,
+          "hum": 73,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797786690038,
+          "temp": 37.67,
+          "hum": 72.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797787590038,
+          "temp": 37.58,
+          "hum": 74.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797788490038,
+          "temp": 37.67,
+          "hum": 75.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797789390038,
+          "temp": 37.52,
+          "hum": 74.6,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797790290038,
+          "temp": 37.58,
+          "hum": 74.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797791190038,
+          "temp": 37.55,
+          "hum": 75.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797792090038,
+          "temp": 37.43,
+          "hum": 75.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797792990038,
+          "temp": 37.49,
+          "hum": 74.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797793890038,
+          "temp": 37.47,
+          "hum": 73.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797794790038,
+          "temp": 37.39,
+          "hum": 74.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797795690038,
+          "temp": 37.37,
+          "hum": 74.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797796590038,
+          "temp": 37.28,
+          "hum": 72.7,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797797490038,
+          "temp": 37.39,
+          "hum": 73,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797798390038,
+          "temp": 37.28,
+          "hum": 72.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797799290038,
+          "temp": 37.38,
+          "hum": 72.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797800190038,
+          "temp": 37.36,
+          "hum": 71.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797801090038,
+          "temp": 37.45,
+          "hum": 70.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797801990038,
+          "temp": 37.5,
+          "hum": 71.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797802890038,
+          "temp": 37.47,
+          "hum": 70.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797803790038,
+          "temp": 37.52,
+          "hum": 71,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797804690038,
+          "temp": 37.62,
+          "hum": 70,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797805590038,
+          "temp": 37.6,
+          "hum": 71.1,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797806490038,
+          "temp": 37.59,
+          "hum": 70.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797807390038,
+          "temp": 37.72,
+          "hum": 70.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797808290038,
+          "temp": 37.59,
+          "hum": 71.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797809190038,
+          "temp": 37.6,
+          "hum": 70.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797810090038,
+          "temp": 37.69,
+          "hum": 71.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797810990038,
+          "temp": 37.58,
+          "hum": 71.3,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797811890038,
+          "temp": 37.55,
+          "hum": 71.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797812790038,
+          "temp": 37.54,
+          "hum": 71.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797813690038,
+          "temp": 37.55,
+          "hum": 73,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797814590038,
+          "temp": 37.53,
+          "hum": 73.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797815490038,
+          "temp": 37.38,
+          "hum": 74.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797816390038,
+          "temp": 37.46,
+          "hum": 74.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797817290038,
+          "temp": 37.36,
+          "hum": 75.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797818190038,
+          "temp": 37.32,
+          "hum": 75.5,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797819090038,
+          "temp": 37.33,
+          "hum": 75.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797819990038,
+          "temp": 37.35,
+          "hum": 74.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797820890038,
+          "temp": 37.28,
+          "hum": 73.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797821790038,
+          "temp": 37.3,
+          "hum": 74.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797822690038,
+          "temp": 37.33,
+          "hum": 74.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797823590038,
+          "temp": 37.49,
+          "hum": 74.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797824490038,
+          "temp": 37.53,
+          "hum": 72.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797825390038,
+          "temp": 37.43,
+          "hum": 74.1,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797826290038,
+          "temp": 37.5,
+          "hum": 72,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797827190038,
+          "temp": 37.54,
+          "hum": 73.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797828090038,
+          "temp": 37.59,
+          "hum": 71.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797828990038,
+          "temp": 37.62,
+          "hum": 71.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797829890038,
+          "temp": 37.67,
+          "hum": 71.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797830790038,
+          "temp": 37.65,
+          "hum": 70.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797831690038,
+          "temp": 37.65,
+          "hum": 70.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797832590038,
+          "temp": 37.65,
+          "hum": 69.7,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797833490038,
+          "temp": 37.58,
+          "hum": 70.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797834390038,
+          "temp": 37.58,
+          "hum": 70.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797835290038,
+          "temp": 37.62,
+          "hum": 70,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797836190038,
+          "temp": 37.59,
+          "hum": 71.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797837090038,
+          "temp": 37.5,
+          "hum": 71.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797837990038,
+          "temp": 37.4,
+          "hum": 72.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797838890038,
+          "temp": 37.39,
+          "hum": 72.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797839790038,
+          "temp": 37.4,
+          "hum": 72.1,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797840690038,
+          "temp": 37.38,
+          "hum": 71.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797841590038,
+          "temp": 37.4,
+          "hum": 73.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797842490038,
+          "temp": 37.37,
+          "hum": 72.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797843390038,
+          "temp": 37.34,
+          "hum": 73.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797844290038,
+          "temp": 37.36,
+          "hum": 73.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797845190038,
+          "temp": 37.4,
+          "hum": 74.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797846090038,
+          "temp": 37.43,
+          "hum": 73.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797846990038,
+          "temp": 37.39,
+          "hum": 74.1,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797847890038,
+          "temp": 37.51,
+          "hum": 73.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797848790038,
+          "temp": 37.57,
+          "hum": 73.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797849690038,
+          "temp": 37.52,
+          "hum": 74.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797850590038,
+          "temp": 37.59,
+          "hum": 75.1,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797851490038,
+          "temp": 37.63,
+          "hum": 74.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797852390038,
+          "temp": 37.67,
+          "hum": 74.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797853290038,
+          "temp": 37.64,
+          "hum": 74,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797854190038,
+          "temp": 37.6,
+          "hum": 72.5,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797855090038,
+          "temp": 37.61,
+          "hum": 73.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797855990038,
+          "temp": 37.64,
+          "hum": 71.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797856890038,
+          "temp": 37.59,
+          "hum": 71,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797857790038,
+          "temp": 37.59,
+          "hum": 71.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797858690038,
+          "temp": 37.5,
+          "hum": 71.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797859590038,
+          "temp": 37.49,
+          "hum": 71.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797860490038,
+          "temp": 37.41,
+          "hum": 69.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797861390038,
+          "temp": 37.38,
+          "hum": 69.6,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797862290038,
+          "temp": 37.41,
+          "hum": 70,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797863190038,
+          "temp": 37.31,
+          "hum": 71,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797864090038,
+          "temp": 37.38,
+          "hum": 70.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797864990038,
+          "temp": 37.29,
+          "hum": 71.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797865890038,
+          "temp": 37.33,
+          "hum": 71.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797866790038,
+          "temp": 37.42,
+          "hum": 71.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797867690038,
+          "temp": 37.39,
+          "hum": 72.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797868590038,
+          "temp": 37.47,
+          "hum": 72.4,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797869490038,
+          "temp": 37.45,
+          "hum": 71.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797870390038,
+          "temp": 37.54,
+          "hum": 72.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797871290038,
+          "temp": 37.54,
+          "hum": 73.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797872190038,
+          "temp": 37.6,
+          "hum": 74.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797873090038,
+          "temp": 37.65,
+          "hum": 74.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797873990038,
+          "temp": 37.69,
+          "hum": 73.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797874890038,
+          "temp": 37.66,
+          "hum": 73.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797875790038,
+          "temp": 37.6,
+          "hum": 75.2,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797876690038,
+          "temp": 37.71,
+          "hum": 75.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797877590038,
+          "temp": 37.62,
+          "hum": 73.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797878490038,
+          "temp": 37.69,
+          "hum": 75,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797879390038,
+          "temp": 37.66,
+          "hum": 73.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797880290038,
+          "temp": 37.64,
+          "hum": 74.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797881190038,
+          "temp": 37.54,
+          "hum": 72.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797882090038,
+          "temp": 37.53,
+          "hum": 74,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797882990038,
+          "temp": 37.39,
+          "hum": 73.3,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797883890038,
+          "temp": 37.41,
+          "hum": 73.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797884790038,
+          "temp": 37.42,
+          "hum": 72.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797885690038,
+          "temp": 37.41,
+          "hum": 70.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797886590038,
+          "temp": 37.33,
+          "hum": 71.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797887490038,
+          "temp": 37.29,
+          "hum": 70.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797888390038,
+          "temp": 37.3,
+          "hum": 71.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797889290038,
+          "temp": 37.35,
+          "hum": 70.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797890190038,
+          "temp": 37.43,
+          "hum": 70.3,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797891090038,
+          "temp": 37.4,
+          "hum": 71.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797891990038,
+          "temp": 37.4,
+          "hum": 70.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797892890038,
+          "temp": 37.43,
+          "hum": 70.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797893790038,
+          "temp": 37.5,
+          "hum": 70.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797894690038,
+          "temp": 37.52,
+          "hum": 70.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797895590038,
+          "temp": 37.58,
+          "hum": 71.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797896490038,
+          "temp": 37.6,
+          "hum": 71.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797897390038,
+          "temp": 37.68,
+          "hum": 72.2,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797898290038,
+          "temp": 37.7,
+          "hum": 72.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797899190038,
+          "temp": 37.72,
+          "hum": 73,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797900090038,
+          "temp": 37.63,
+          "hum": 74.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797900990038,
+          "temp": 37.59,
+          "hum": 73.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797901890038,
+          "temp": 37.64,
+          "hum": 74.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797902790038,
+          "temp": 37.55,
+          "hum": 74.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797903690038,
+          "temp": 37.55,
+          "hum": 74.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797904590038,
+          "temp": 37.49,
+          "hum": 75.2,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        }
+      ]
+    },
+    "sol-couvoir-03": {
+      "id": "sol-couvoir-03",
+      "name": "حاضنة السمان شبه الصناعية",
+      "branch": "مزرعة الجنوب — الوحدة 2",
+      "capacity": 1200,
+      "lanIp": "192.168.1.48",
+      "sensorModel": "DHT22",
+      "controllerModel": "XM-18 + ESP32-S3",
+      "thresholds": {
+        "tempMin": 37.3,
+        "tempMax": 38,
+        "tempTarget": 37.7,
+        "humMin": 48,
+        "humMax": 58,
+        "humTarget": 53,
+        "hatchHumMin": 65,
+        "hatchHumMax": 74
+      },
+      "batch": {
+        "species": "quail",
+        "batchCode": "SC-2026-022",
+        "eggCount": 1120,
+        "startedAt": 1797472590038,
+        "totalDays": 17,
+        "hatchLockdownDay": 14
+      },
+      "live": {
+        "couvoirId": "sol-couvoir-03",
+        "sensorOk": true,
+        "temp": 38.05,
+        "hum": 46.8,
+        "heaterOn": false,
+        "turnerOn": true,
+        "alarm": false,
+        "uptimeSec": 9410,
+        "updatedAt": 1797904586038
+      },
+      "history": [
+        {
+          "ts": 1797774990038,
+          "temp": 37.47,
+          "hum": 50.8,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797775890038,
+          "temp": 37.61,
+          "hum": 50.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797776790038,
+          "temp": 37.56,
+          "hum": 49.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797777690038,
+          "temp": 37.56,
+          "hum": 50.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797778590038,
+          "temp": 37.68,
+          "hum": 49.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797779490038,
+          "temp": 37.63,
+          "hum": 49.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797780390038,
+          "temp": 37.75,
+          "hum": 50.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797781290038,
+          "temp": 37.71,
+          "hum": 50.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797782190038,
+          "temp": 37.76,
+          "hum": 50.6,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797783090038,
+          "temp": 37.77,
+          "hum": 50.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797783990038,
+          "temp": 37.84,
+          "hum": 51,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797784890038,
+          "temp": 37.85,
+          "hum": 53.1,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797785790038,
+          "temp": 37.84,
+          "hum": 53,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797786690038,
+          "temp": 37.91,
+          "hum": 52.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797787590038,
+          "temp": 37.78,
+          "hum": 53.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797788490038,
+          "temp": 37.86,
+          "hum": 54.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797789390038,
+          "temp": 37.79,
+          "hum": 53.7,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797790290038,
+          "temp": 37.69,
+          "hum": 54,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797791190038,
+          "temp": 37.74,
+          "hum": 53.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797792090038,
+          "temp": 37.64,
+          "hum": 54.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797792990038,
+          "temp": 37.68,
+          "hum": 54.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797793890038,
+          "temp": 37.67,
+          "hum": 53.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797794790038,
+          "temp": 37.56,
+          "hum": 52.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797795690038,
+          "temp": 37.54,
+          "hum": 52.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797796590038,
+          "temp": 37.56,
+          "hum": 52.4,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797797490038,
+          "temp": 37.51,
+          "hum": 53,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797798390038,
+          "temp": 37.49,
+          "hum": 51.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797799290038,
+          "temp": 37.62,
+          "hum": 51.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797800190038,
+          "temp": 37.58,
+          "hum": 52.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797801090038,
+          "temp": 37.63,
+          "hum": 50.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797801990038,
+          "temp": 37.61,
+          "hum": 51.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797802890038,
+          "temp": 37.69,
+          "hum": 50.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797803790038,
+          "temp": 37.81,
+          "hum": 50.3,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797804690038,
+          "temp": 37.8,
+          "hum": 49.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797805590038,
+          "temp": 37.77,
+          "hum": 49.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797806490038,
+          "temp": 37.87,
+          "hum": 49.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797807390038,
+          "temp": 37.92,
+          "hum": 50.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797808290038,
+          "temp": 37.86,
+          "hum": 50.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797809190038,
+          "temp": 37.8,
+          "hum": 49.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797810090038,
+          "temp": 37.88,
+          "hum": 50.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797810990038,
+          "temp": 37.87,
+          "hum": 52.2,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797811890038,
+          "temp": 37.84,
+          "hum": 51.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797812790038,
+          "temp": 37.7,
+          "hum": 52.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797813690038,
+          "temp": 37.66,
+          "hum": 53.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797814590038,
+          "temp": 37.73,
+          "hum": 52.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797815490038,
+          "temp": 37.66,
+          "hum": 53.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797816390038,
+          "temp": 37.59,
+          "hum": 53.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797817290038,
+          "temp": 37.52,
+          "hum": 53.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797818190038,
+          "temp": 37.61,
+          "hum": 55,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797819090038,
+          "temp": 37.56,
+          "hum": 54.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797819990038,
+          "temp": 37.58,
+          "hum": 54.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797820890038,
+          "temp": 37.48,
+          "hum": 53.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797821790038,
+          "temp": 37.58,
+          "hum": 53.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797822690038,
+          "temp": 37.54,
+          "hum": 52.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797823590038,
+          "temp": 37.68,
+          "hum": 52.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797824490038,
+          "temp": 37.66,
+          "hum": 53.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797825390038,
+          "temp": 37.63,
+          "hum": 53.5,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797826290038,
+          "temp": 37.71,
+          "hum": 51.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797827190038,
+          "temp": 37.76,
+          "hum": 51.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797828090038,
+          "temp": 37.82,
+          "hum": 51.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797828990038,
+          "temp": 37.84,
+          "hum": 50.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797829890038,
+          "temp": 37.91,
+          "hum": 50.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797830790038,
+          "temp": 37.81,
+          "hum": 49.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797831690038,
+          "temp": 37.81,
+          "hum": 50.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797832590038,
+          "temp": 37.89,
+          "hum": 49.3,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797833490038,
+          "temp": 37.86,
+          "hum": 50,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797834390038,
+          "temp": 37.8,
+          "hum": 49.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797835290038,
+          "temp": 37.82,
+          "hum": 49.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797836190038,
+          "temp": 37.71,
+          "hum": 50.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797837090038,
+          "temp": 37.74,
+          "hum": 49.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797837990038,
+          "temp": 37.69,
+          "hum": 50.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797838890038,
+          "temp": 37.61,
+          "hum": 51.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797839790038,
+          "temp": 37.64,
+          "hum": 52.1,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797840690038,
+          "temp": 37.62,
+          "hum": 51.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797841590038,
+          "temp": 37.53,
+          "hum": 51.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797842490038,
+          "temp": 37.55,
+          "hum": 52.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797843390038,
+          "temp": 37.5,
+          "hum": 53.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797844290038,
+          "temp": 37.59,
+          "hum": 53.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797845190038,
+          "temp": 37.57,
+          "hum": 53.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797846090038,
+          "temp": 37.6,
+          "hum": 53.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797846990038,
+          "temp": 37.6,
+          "hum": 53.9,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797847890038,
+          "temp": 37.76,
+          "hum": 54.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797848790038,
+          "temp": 37.75,
+          "hum": 53.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797849690038,
+          "temp": 37.73,
+          "hum": 53.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797850590038,
+          "temp": 37.75,
+          "hum": 53.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797851490038,
+          "temp": 37.87,
+          "hum": 53.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797852390038,
+          "temp": 37.91,
+          "hum": 52.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797853290038,
+          "temp": 37.86,
+          "hum": 53.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797854190038,
+          "temp": 37.88,
+          "hum": 53.3,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797855090038,
+          "temp": 37.82,
+          "hum": 52.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797855990038,
+          "temp": 37.89,
+          "hum": 50.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797856890038,
+          "temp": 37.75,
+          "hum": 50.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797857790038,
+          "temp": 37.76,
+          "hum": 50.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797858690038,
+          "temp": 37.79,
+          "hum": 50.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797859590038,
+          "temp": 37.73,
+          "hum": 50.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797860490038,
+          "temp": 37.69,
+          "hum": 49.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797861390038,
+          "temp": 37.67,
+          "hum": 50.3,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797862290038,
+          "temp": 37.52,
+          "hum": 48.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797863190038,
+          "temp": 37.53,
+          "hum": 50.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797864090038,
+          "temp": 37.49,
+          "hum": 50.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797864990038,
+          "temp": 37.58,
+          "hum": 50.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797865890038,
+          "temp": 37.49,
+          "hum": 49.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797866790038,
+          "temp": 37.62,
+          "hum": 51.2,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797867690038,
+          "temp": 37.63,
+          "hum": 52,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797868590038,
+          "temp": 37.59,
+          "hum": 51.6,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797869490038,
+          "temp": 37.68,
+          "hum": 52.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797870390038,
+          "temp": 37.66,
+          "hum": 51.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797871290038,
+          "temp": 37.71,
+          "hum": 53.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797872190038,
+          "temp": 37.78,
+          "hum": 52.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797873090038,
+          "temp": 37.83,
+          "hum": 54.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797873990038,
+          "temp": 37.82,
+          "hum": 53.1,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797874890038,
+          "temp": 37.83,
+          "hum": 54.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797875790038,
+          "temp": 37.81,
+          "hum": 53.5,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797876690038,
+          "temp": 37.83,
+          "hum": 54.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797877590038,
+          "temp": 37.85,
+          "hum": 54.6,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797878490038,
+          "temp": 37.81,
+          "hum": 54.3,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797879390038,
+          "temp": 37.85,
+          "hum": 53.1,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797880290038,
+          "temp": 37.77,
+          "hum": 53.9,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797881190038,
+          "temp": 37.71,
+          "hum": 52.3,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797882090038,
+          "temp": 37.72,
+          "hum": 53.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797882990038,
+          "temp": 37.6,
+          "hum": 51.7,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797883890038,
+          "temp": 37.64,
+          "hum": 51.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797884790038,
+          "temp": 37.61,
+          "hum": 50.5,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797885690038,
+          "temp": 37.6,
+          "hum": 51,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797886590038,
+          "temp": 37.48,
+          "hum": 51.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797887490038,
+          "temp": 37.5,
+          "hum": 49.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797888390038,
+          "temp": 37.52,
+          "hum": 49.8,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797889290038,
+          "temp": 37.59,
+          "hum": 50,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797890190038,
+          "temp": 37.62,
+          "hum": 49.2,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797891090038,
+          "temp": 37.57,
+          "hum": 49.7,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797891990038,
+          "temp": 37.69,
+          "hum": 49.1,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797892890038,
+          "temp": 37.7,
+          "hum": 50.6,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797893790038,
+          "temp": 37.72,
+          "hum": 50.9,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797894690038,
+          "temp": 37.8,
+          "hum": 51.1,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797895590038,
+          "temp": 37.8,
+          "hum": 51.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797896490038,
+          "temp": 37.83,
+          "hum": 50.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797897390038,
+          "temp": 37.79,
+          "hum": 52.1,
+          "heaterOn": false,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797898290038,
+          "temp": 37.89,
+          "hum": 51.5,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797899190038,
+          "temp": 37.84,
+          "hum": 52.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797900090038,
+          "temp": 37.78,
+          "hum": 53.2,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797900990038,
+          "temp": 37.87,
+          "hum": 53.4,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797901890038,
+          "temp": 37.76,
+          "hum": 54.7,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797902790038,
+          "temp": 37.84,
+          "hum": 53.8,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797903690038,
+          "temp": 37.72,
+          "hum": 54.4,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1797904590038,
+          "temp": 37.64,
+          "hum": 54.4,
+          "heaterOn": true,
+          "turnerOn": true,
+          "sensorOk": true,
+          "alarm": false
+        }
+      ]
+    }
+  },
+  "alerts": [
+    {
+      "id": "alt-1797904684407-791",
+      "couvoirId": "sol-couvoir-01",
+      "severity": "info",
+      "code": "SIM_NORMAL",
+      "title": "عودة القراءات إلى الوضع المثالي",
+      "message": "استقرت الحرارة عند 37.6°C والرطوبة عند 55%.",
+      "ts": 1797904684407,
+      "acknowledged": false
+    },
+    {
+      "id": "alt-1797904683858-329",
+      "couvoirId": "sol-couvoir-01",
+      "severity": "warning",
+      "code": "STREAM_OFFLINE",
+      "title": "انقطع بث البيانات (>30 ثانية)",
+      "message": "لم يتم استلام حزمة JSON جديدة منذ 48 ثانية. تم تفعيل مؤشر Offline.",
+      "ts": 1797904683858,
+      "acknowledged": false
+    },
+    {
+      "id": "alt-1797904683327-789",
+      "couvoirId": "sol-couvoir-01",
+      "severity": "critical",
+      "code": "TEMP_HIGH",
+      "title": "ارتفاع حرج في الحرارة",
+      "message": "تم رصد 38.8°C داخل حاضنة النور الرئيسية. تفعيل جرس الإنذار المحلي.",
+      "ts": 1797904683327,
+      "acknowledged": false
+    },
+    {
+      "id": "alt-1797904623458-208",
+      "couvoirId": "sol-couvoir-01",
+      "severity": "info",
+      "code": "RETENTION_CLEANUP",
+      "title": "تنظيف تلقائي للسجل الزمني (+48 ساعة)",
+      "message": "تم حذف 17 نقطة تاريخية أقدم من 48 ساعة والاحتفاظ بـ 194 نقطة.",
+      "ts": 1797904623458,
+      "acknowledged": false
+    },
+    {
+      "id": "alt-1797904622360-761",
+      "couvoirId": "sol-couvoir-01",
+      "severity": "info",
+      "code": "SIM_NORMAL",
+      "title": "عودة القراءات إلى الوضع المثالي",
+      "message": "استقرت الحرارة عند 37.6°C والرطوبة عند 55%.",
+      "ts": 1797904622360,
+      "acknowledged": false
+    },
+    {
+      "id": "alt-1797904620113-575",
+      "couvoirId": "sol-couvoir-01",
+      "severity": "critical",
+      "code": "TEMP_HIGH",
+      "title": "ارتفاع حرج في الحرارة",
+      "message": "تم رصد 38.8°C داخل حاضنة النور الرئيسية. تفعيل جرس الإنذار المحلي.",
+      "ts": 1797904620113,
+      "acknowledged": false
+    },
+    {
+      "id": "alt-seed-1",
+      "couvoirId": "sol-couvoir-03",
+      "severity": "warning",
+      "code": "HUM_LOW",
+      "title": "انخفاض الرطوبة عن النطاق",
+      "message": "حاضنة السمان سجّلت 46.8% مقارنة بالحد الأدنى 48%. يُنصح بفحص خزان المرطّب.",
+      "ts": 1797903750038,
+      "acknowledged": false
+    },
+    {
+      "id": "alt-seed-2",
+      "couvoirId": "sol-couvoir-02",
+      "severity": "info",
+      "code": "HATCH_STAGE",
+      "title": "دخول مرحلة التفقيس النهائي",
+      "message": "الدفعة SC-2026-019 وصلت إلى اليوم 26 وتم تفعيل نطاق الرطوبة المرتفع (70%–80%).",
+      "ts": 1797893790038,
+      "acknowledged": true
+    },
+    {
+      "id": "alt-seed-3",
+      "couvoirId": "sol-couvoir-01",
+      "severity": "info",
+      "code": "TURNER_CYCLE",
+      "title": "اكتملت دورة التقليب الآلي",
+      "message": "تم التحقق من استجابة محرك التقليب عبر العازل الضوئي PC817 (GPIO 19).",
+      "ts": 1797901290038,
+      "acknowledged": true
+    }
+  ]
+}
