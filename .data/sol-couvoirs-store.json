@@ -29,13 +29,13 @@
       "live": {
         "couvoirId": "sol-couvoir-01",
         "sensorOk": true,
-        "temp": 37.6,
-        "hum": 55,
+        "temp": 37.55,
+        "hum": 70.2,
         "heaterOn": true,
         "turnerOn": false,
         "alarm": false,
-        "uptimeSec": 14845,
-        "updatedAt": 1797904684407
+        "uptimeSec": 14865,
+        "updatedAt": 1798643950822
       },
       "history": [
         {
@@ -1795,6 +1795,24 @@
         },
         {
           "ts": 1797904684407,
+          "temp": 37.6,
+          "hum": 55,
+          "heaterOn": true,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": false
+        },
+        {
+          "ts": 1798643948516,
+          "temp": 38.8,
+          "hum": 55,
+          "heaterOn": false,
+          "turnerOn": false,
+          "sensorOk": true,
+          "alarm": true
+        },
+        {
+          "ts": 1798643948957,
           "temp": 37.6,
           "hum": 55,
           "heaterOn": true,
@@ -4496,6 +4514,26 @@
     }
   },
   "alerts": [
+    {
+      "id": "alt-1798643948957-62",
+      "couvoirId": "sol-couvoir-01",
+      "severity": "info",
+      "code": "SIM_NORMAL",
+      "title": "عودة القراءات إلى الوضع المثالي",
+      "message": "استقرت الحرارة عند 37.6°C والرطوبة عند 55%.",
+      "ts": 1798643948957,
+      "acknowledged": false
+    },
+    {
+      "id": "alt-1798643948516-805",
+      "couvoirId": "sol-couvoir-01",
+      "severity": "critical",
+      "code": "TEMP_HIGH",
+      "title": "ارتفاع حرج في الحرارة",
+      "message": "تم رصد 38.8°C داخل حاضنة النور الرئيسية. تفعيل جرس الإنذار المحلي.",
+      "ts": 1798643948516,
+      "acknowledged": false
+    },
     {
       "id": "alt-1797904684407-791",
       "couvoirId": "sol-couvoir-01",

@@ -54,6 +54,7 @@ export default function App() {
   const [lanConnected, setLanConnected] = useState(false);
 
   const demoFrozenOfflineRef = useRef(false);
+  const pollingInFlightRef = useRef(false);
 
   const activeCouvoir = useMemo(() => {
     return couvoirs.find((c) => c.id === activeId) || couvoirs[0] || null;
@@ -69,38 +70,70 @@ export default function App() {
     );
   }, [activeCouvoir, nowMs]);
 
+  const activeCouvoirRef = useRef<FleetItem | null>(activeCouvoir);
+  const evaluationRef = useRef(evaluation);
+  useEffect(() => {
+    activeCouvoirRef.current = activeCouvoir;
+  }, [activeCouvoir]);
+  useEffect(() => {
+    evaluationRef.current = evaluation;
+  }, [evaluation]);
+
   const shouldAlarm = !!evaluation && (evaluation.overallStatus === 'danger' || evaluation.isOffline);
   const alarmAudio = useAlarmAudio(shouldAlarm);
 
-  const fetchCouvoirs = useCallback(async () => {
-    const res = await fetch('/api/couvoirs');
-    if (!res.ok) throw new Error('تعذّر تحميل بيانات الحاضنات.');
-    const data = (await res.json()) as { couvoirs: FleetItem[]; serverTime: number };
-    setCouvoirs(data.couvoirs);
-    setNowMs(data.serverTime || Date.now());
-    setLastRefreshAt(Date.now());
-    setApiError(null);
-    return data.couvoirs;
+  const fetchCouvoirs = useCallback(async (suppressError = false) => {
+    try {
+      const res = await fetch('/api/couvoirs', { cache: 'no-store' });
+      if (!res.ok) throw new Error('تعذّر تحميل بيانات الحاضنات.');
+      const data = (await res.json()) as { couvoirs: FleetItem[]; serverTime: number };
+      setCouvoirs(data.couvoirs);
+      setNowMs(data.serverTime || Date.now());
+      setLastRefreshAt(Date.now());
+      setApiError(null);
+      return data.couvoirs;
+    } catch (err) {
+      if (!suppressError) {
+        setApiError(
+          err instanceof Error && !/failed to fetch/i.test(err.message)
+            ? err.message
+            : 'تعذّر الاتصال بالخادم حالياً. يرجى إعادة المحاولة.'
+        );
+      }
+      return null;
+    }
   }, []);
 
   const fetchHistory = useCallback(async (id: string, hours: number) => {
-    const res = await fetch(`/api/couvoirs/${encodeURIComponent(id)}/history?hours=${hours}`);
-    if (!res.ok) return;
-    const data = (await res.json()) as {
-      points: HistoryPoint[];
-      totalStored: number;
-      expiredCount: number;
-    };
-    setHistory(data.points);
-    setTotalStored(data.totalStored);
-    setExpiredCount(data.expiredCount);
+    try {
+      const res = await fetch(`/api/couvoirs/${encodeURIComponent(id)}/history?hours=${hours}`, {
+        cache: 'no-store',
+      });
+      if (!res.ok) return;
+      const data = (await res.json()) as {
+        points: HistoryPoint[];
+        totalStored: number;
+        expiredCount: number;
+      };
+      setHistory(data.points);
+      setTotalStored(data.totalStored);
+      setExpiredCount(data.expiredCount);
+    } catch {
+      // Keep last known history points on transient network drop
+    }
   }, []);
 
   const fetchAlerts = useCallback(async (id: string) => {
-    const res = await fetch(`/api/couvoirs/${encodeURIComponent(id)}/alerts`);
-    if (!res.ok) return;
-    const data = (await res.json()) as { alerts: AlertEvent[] };
-    setAlerts(data.alerts);
+    try {
+      const res = await fetch(`/api/couvoirs/${encodeURIComponent(id)}/alerts`, {
+        cache: 'no-store',
+      });
+      if (!res.ok) return;
+      const data = (await res.json()) as { alerts: AlertEvent[] };
+      setAlerts(data.alerts);
+    } catch {
+      // Keep last known alerts on transient network drop
+    }
   }, []);
 
   // Initial load
@@ -109,14 +142,11 @@ export default function App() {
     (async () => {
       try {
         const list = await fetchCouvoirs();
-        const initialId = list[0]?.id || 'sol-couvoir-01';
-        if (mounted) {
-          setActiveId(initialId);
-          setLanIpInput(list[0]?.lanIp || '192.168.1.45');
-          await Promise.all([fetchHistory(initialId, 24), fetchAlerts(initialId)]);
-        }
-      } catch (err) {
-        if (mounted) setApiError(err instanceof Error ? err.message : 'خطأ في الاتصال بالخادم.');
+        if (!mounted || !list || list.length === 0) return;
+        const initialId = list[0].id || 'sol-couvoir-01';
+        setActiveId(initialId);
+        setLanIpInput(list[0].lanIp || '192.168.1.45');
+        await Promise.all([fetchHistory(initialId, 24), fetchAlerts(initialId)]);
       } finally {
         if (mounted) setLoading(false);
       }
@@ -129,7 +159,7 @@ export default function App() {
   // Reload history & alerts when active couvoir or chart range changes
   useEffect(() => {
     if (!activeId || loading) return;
-    void Promise.all([fetchHistory(activeId, rangeHours), fetchAlerts(activeId)]);
+    void Promise.all([fetchHistory(activeId, rangeHours), fetchAlerts(activeId)]).catch(() => {});
   }, [activeId, rangeHours, loading, fetchHistory, fetchAlerts]);
 
   // Keep clock ticking for live 30s Offline detection
@@ -144,6 +174,17 @@ export default function App() {
     if (!check.valid) {
       setLanError(check.error || 'عنوان IP غير صالح.');
       setLanConnected(false);
+      return;
+    }
+    if (
+      typeof window !== 'undefined' &&
+      window.location.protocol === 'https:' &&
+      check.normalizedUrl.startsWith('http://')
+    ) {
+      setLanConnected(false);
+      setLanError(
+        'المتصفح يمنع طلبات HTTP المحلية من داخل صفحة HTTPS. شغّل اللوحة محلياً أو استخدم الوضع السحابي / رابط HTTPS.'
+      );
       return;
     }
     setLanError(null);
@@ -163,7 +204,7 @@ export default function App() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(validated.data),
       });
-      await fetchCouvoirs();
+      await fetchCouvoirs(true);
       await fetchAlerts(activeId);
     } catch {
       setLanConnected(false);
@@ -176,41 +217,55 @@ export default function App() {
   }, [lanIpInput, activeId, fetchCouvoirs, fetchAlerts]);
 
   useEffect(() => {
-    if (loading || !activeCouvoir) return;
+    if (loading) return;
 
-    const interval = window.setInterval(() => {
-      if (mode === 'lan') {
-        void pollLanEndpoint();
-      } else if (mode === 'cloud') {
-        void fetchCouvoirs();
-        void fetchAlerts(activeId);
-      } else if (mode === 'demo' && !demoFrozenOfflineRef.current) {
-        // Gentle realistic drift in Demo mode when not holding a simulated offline fault
-        if (activeCouvoir.live.sensorOk && !activeCouvoir.live.alarm) {
-          const tTarget = activeCouvoir.thresholds.tempTarget;
-          const hTarget = evaluation?.isHatchStage
-            ? (activeCouvoir.thresholds.hatchHumMin + activeCouvoir.thresholds.hatchHumMax) / 2
-            : activeCouvoir.thresholds.humTarget;
-          const driftT = Number((tTarget + (Math.random() - 0.5) * 0.24).toFixed(2));
-          const driftH = Number((hTarget + (Math.random() - 0.5) * 1.4).toFixed(1));
-          const heaterOn = driftT < tTarget;
-          void fetch(`/api/couvoirs/${encodeURIComponent(activeId)}/telemetry`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              ...activeCouvoir.live,
-              temp: driftT,
-              hum: driftH,
-              heaterOn,
-              uptimeSec: activeCouvoir.live.uptimeSec + 5,
-            }),
-          }).then(() => fetchCouvoirs());
+    const interval = window.setInterval(async () => {
+      if (pollingInFlightRef.current) return;
+      const current = activeCouvoirRef.current;
+      const currentEval = evaluationRef.current;
+      if (!current) return;
+
+      pollingInFlightRef.current = true;
+      try {
+        if (mode === 'lan') {
+          await pollLanEndpoint();
+        } else if (mode === 'cloud') {
+          await Promise.all([fetchCouvoirs(true), fetchAlerts(activeId)]);
+        } else if (mode === 'demo' && !demoFrozenOfflineRef.current) {
+          // Gentle realistic drift in Demo mode when not holding a simulated offline fault
+          if (current.live.sensorOk && !current.live.alarm) {
+            const tTarget = current.thresholds.tempTarget;
+            const hTarget = currentEval?.isHatchStage
+              ? (current.thresholds.hatchHumMin + current.thresholds.hatchHumMax) / 2
+              : current.thresholds.humTarget;
+            const driftT = Number((tTarget + (Math.random() - 0.5) * 0.24).toFixed(2));
+            const driftH = Number((hTarget + (Math.random() - 0.5) * 1.4).toFixed(1));
+            const heaterOn = driftT < tTarget;
+            const res = await fetch(`/api/couvoirs/${encodeURIComponent(activeId)}/telemetry`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                ...current.live,
+                temp: driftT,
+                hum: driftH,
+                heaterOn,
+                uptimeSec: current.live.uptimeSec + 5,
+              }),
+            });
+            if (res.ok) {
+              await fetchCouvoirs(true);
+            }
+          }
         }
+      } catch {
+        // Ignore transient background polling failures; next interval retries automatically
+      } finally {
+        pollingInFlightRef.current = false;
       }
     }, 5000);
 
     return () => window.clearInterval(interval);
-  }, [loading, mode, activeId, activeCouvoir, evaluation, pollLanEndpoint, fetchCouvoirs, fetchAlerts]);
+  }, [loading, mode, activeId, pollLanEndpoint, fetchCouvoirs, fetchAlerts]);
 
   const handleSelectCouvoir = (id: string) => {
     demoFrozenOfflineRef.current = false;
@@ -224,47 +279,64 @@ export default function App() {
     scenario: 'normal' | 'overheat' | 'lowhum' | 'sensor_fault' | 'offline' | 'snapshot'
   ) => {
     demoFrozenOfflineRef.current = scenario === 'offline';
-    await fetch(`/api/couvoirs/${encodeURIComponent(activeId)}/simulate-event`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ scenario }),
-    });
-    await Promise.all([
-      fetchCouvoirs(),
-      fetchHistory(activeId, rangeHours),
-      fetchAlerts(activeId),
-    ]);
+    try {
+      await fetch(`/api/couvoirs/${encodeURIComponent(activeId)}/simulate-event`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ scenario }),
+      });
+      await Promise.all([
+        fetchCouvoirs(true),
+        fetchHistory(activeId, rangeHours),
+        fetchAlerts(activeId),
+      ]);
+    } catch {
+      setApiError('تعذّر إرسال أمر المحاكاة إلى الخادم.');
+    }
   };
 
   const handleAckAlert = async (alertId: string) => {
-    await fetch(`/api/couvoirs/${encodeURIComponent(activeId)}/alerts/ack`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ alertId }),
-    });
-    await fetchAlerts(activeId);
+    try {
+      await fetch(`/api/couvoirs/${encodeURIComponent(activeId)}/alerts/ack`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ alertId }),
+      });
+      await fetchAlerts(activeId);
+    } catch {
+      // ignore transient network failure
+    }
   };
 
   const handleAckAllAlerts = async () => {
-    await fetch(`/api/couvoirs/${encodeURIComponent(activeId)}/alerts/ack`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ alertId: 'ALL' }),
-    });
-    await fetchAlerts(activeId);
+    try {
+      await fetch(`/api/couvoirs/${encodeURIComponent(activeId)}/alerts/ack`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ alertId: 'ALL' }),
+      });
+      await fetchAlerts(activeId);
+    } catch {
+      // ignore transient network failure
+    }
   };
 
   const handleRunCleanup = async () => {
-    const res = await fetch(`/api/couvoirs/${encodeURIComponent(activeId)}/cleanup`, {
-      method: 'POST',
-    });
-    const data = (await res.json()) as { removedCount: number; keptCount: number };
-    setCleanupResult(
-      data.removedCount > 0
-        ? `تم حذف ${data.removedCount} نقطة تاريخية أقدم من 48 ساعة بنجاح (المتبقي: ${data.keptCount}).`
-        : `لا توجد نقاط أقدم من 48 ساعة حالياً (إجمالي المخزّن: ${data.keptCount}).`
-    );
-    await Promise.all([fetchCouvoirs(), fetchHistory(activeId, rangeHours), fetchAlerts(activeId)]);
+    try {
+      const res = await fetch(`/api/couvoirs/${encodeURIComponent(activeId)}/cleanup`, {
+        method: 'POST',
+      });
+      if (!res.ok) throw new Error();
+      const data = (await res.json()) as { removedCount: number; keptCount: number };
+      setCleanupResult(
+        data.removedCount > 0
+          ? `تم حذف ${data.removedCount} نقطة تاريخية أقدم من 48 ساعة بنجاح (المتبقي: ${data.keptCount}).`
+          : `لا توجد نقاط أقدم من 48 ساعة حالياً (إجمالي المخزّن: ${data.keptCount}).`
+      );
+      await Promise.all([fetchCouvoirs(true), fetchHistory(activeId, rangeHours), fetchAlerts(activeId)]);
+    } catch {
+      setCleanupResult('تعذّر تنفيذ عملية التنظيف حالياً. يرجى المحاولة مجدداً.');
+    }
   };
 
   const handleCreateCouvoir = async (payload: {
@@ -276,23 +348,31 @@ export default function App() {
     sensorModel: 'SHT30' | 'DHT22';
     lanIp: string;
   }): Promise<string | null> => {
-    const res = await fetch('/api/couvoirs', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload),
-    });
-    const data = (await res.json()) as { error?: string };
-    if (!res.ok) return data.error || 'تعذّرت إضافة الحاضنة.';
-    await fetchCouvoirs();
-    return null;
+    try {
+      const res = await fetch('/api/couvoirs', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      const data = (await res.json()) as { error?: string };
+      if (!res.ok) return data.error || 'تعذّرت إضافة الحاضنة.';
+      await fetchCouvoirs(true);
+      return null;
+    } catch {
+      return 'تعذّر الاتصال بالخادم أثناء إضافة الحاضنة.';
+    }
   };
 
   const handleDeleteCouvoir = async (id: string) => {
-    const res = await fetch(`/api/couvoirs/${encodeURIComponent(id)}`, { method: 'DELETE' });
-    if (!res.ok) return;
-    const list = await fetchCouvoirs();
-    if (activeId === id && list[0]) {
-      setActiveId(list[0].id);
+    try {
+      const res = await fetch(`/api/couvoirs/${encodeURIComponent(id)}`, { method: 'DELETE' });
+      if (!res.ok) return;
+      const list = await fetchCouvoirs(true);
+      if (list && activeId === id && list[0]) {
+        setActiveId(list[0].id);
+      }
+    } catch {
+      // ignore transient network failure
     }
   };
 
@@ -301,15 +381,19 @@ export default function App() {
     thresholds: { tempMin: number; tempMax: number; humMin: number; humMax: number },
     incubationDay: number
   ): Promise<string | null> => {
-    const res = await fetch(`/api/couvoirs/${encodeURIComponent(id)}/settings`, {
-      method: 'PUT',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ thresholds, incubationDay }),
-    });
-    const data = (await res.json()) as { error?: string };
-    if (!res.ok) return data.error || 'تعذّر حفظ الإعدادات.';
-    await fetchCouvoirs();
-    return null;
+    try {
+      const res = await fetch(`/api/couvoirs/${encodeURIComponent(id)}/settings`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ thresholds, incubationDay }),
+      });
+      const data = (await res.json()) as { error?: string };
+      if (!res.ok) return data.error || 'تعذّر حفظ الإعدادات.';
+      await fetchCouvoirs(true);
+      return null;
+    } catch {
+      return 'تعذّر الاتصال بالخادم أثناء حفظ الإعدادات.';
+    }
   };
 
   return (
@@ -417,7 +501,15 @@ export default function App() {
             </p>
             <button
               type="button"
-              onClick={() => void fetchCouvoirs()}
+              onClick={() => {
+                void fetchCouvoirs().then((list) => {
+                  if (list && list[0]) {
+                    const nextId = list.some((c) => c.id === activeId) ? activeId : list[0].id;
+                    setActiveId(nextId);
+                    void Promise.all([fetchHistory(nextId, rangeHours), fetchAlerts(nextId)]);
+                  }
+                });
+              }}
               className="mt-4 rounded-md bg-[#D4AF37] px-5 py-2 text-sm font-semibold text-[#0B1D16]"
             >
               إعادة المحاولة
